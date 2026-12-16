@@ -20,7 +20,7 @@ OBJ	=	$(SRC:.c=.o)
 
 NAME	=	my_hunter
 
-CC	=	epiclang
+CC	=	gcc
 
 CFLAGS	=	-Wall -Wextra -Iinclude
 

@@ -51,7 +51,7 @@ OBJ	=	$(SRC:.c=.o)
 
 NAME	=	libmy.a
 
-CC	=	epiclang
+CC	=	gcc
 
 CFLAGS	=	-Wall -Wextra
 
